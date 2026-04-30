@@ -1,0 +1,18 @@
+<div class="container mt-5 col-md-4">
+  <div class="card p-4 shadow">
+    <h2 class="text-center">Login</h2>
+
+    <input [(ngModel)]="email" class="form-control mt-2" placeholder="Email">
+
+    <input [(ngModel)]="password" type="password" class="form-control mt-2" placeholder="Password">
+
+    <button class="btn btn-success w-100 mt-3" (click)="login()">
+      Login
+    </button>
+
+    <p class="text-center mt-3">
+      Don’t have an account?
+      <a routerLink="/signup">Signup</a>
+    </p>
+  </div>
+</div>
